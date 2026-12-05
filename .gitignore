@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.DS_Store
+*.mp4
+*.png
+*.jpg
+*.csv
+*.created.json
+plans/

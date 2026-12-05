@@ -1,0 +1,22 @@
+[
+  {
+    "channelId": "YOUR_TIKTOK_CHANNEL_ID",
+    "dueAt": "2026-12-06T23:00:00.000Z",
+    "text": "Hook line.\n\nStory and lesson.\n\n#tag1 #tag2",
+    "video": "https://example.com/media/clip.mp4"
+  },
+  {
+    "channelId": "YOUR_INSTAGRAM_CHANNEL_ID",
+    "dueAt": "2026-12-06T23:00:00.000Z",
+    "text": "Shorter caption for Instagram.\n\nLink in bio.",
+    "video": "https://example.com/media/clip.mp4",
+    "metadata": {"instagram": {"type": "reel", "shouldShareToFeed": true}}
+  },
+  {
+    "channelId": "YOUR_PINTEREST_CHANNEL_ID",
+    "dueAt": "2026-12-07T18:00:00.000Z",
+    "text": "Pin description with keywords.",
+    "image": "https://example.com/media/pin.jpg",
+    "metadata": {"pinterest": {"boardServiceId": "YOUR_BOARD_ID", "title": "Pin title", "url": "https://example.com/product"}}
+  }
+]
